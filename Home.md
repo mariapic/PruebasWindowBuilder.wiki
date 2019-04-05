@@ -1,6 +1,6 @@
 # Bienvenido a la wiki del repositorio PruebasWindowBuilder
 
-Contiene código *_java_* de una ventana desarrollada con *_swing_*
+Contiene código **_java_** de una ventana desarrollada con **_swing_**
 
 ![](https://github.com/mariapic/PruebasWindowBuilder/blob/master/imagenes/Captura.PNG)
 
