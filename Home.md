@@ -6,6 +6,9 @@ Y esto otra
 
 He metido dos saltos de línea
 
+
+
+
 ![](https://github.com/mariapic/PruebasWindowBuilder/blob/master/imagenes/Captura.PNG)
 
 1. primera opción de la lista
